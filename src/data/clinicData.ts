@@ -35,10 +35,10 @@ export const CLINIC_INFO = {
   googleMapsReviewsUrl:
     'https://www.google.com/maps/search/?api=1&query=Centre+Dentaire+Horizon+Smile+Dr+Youssef+Ait+Ouzdi+Marrakech',
   media: {
-    logo: '/assets/aistudio/2bd1f0a9-d215-4e76-a832-612380381029_removalai_preview_024ab1eb_024ab1eb.png',
-    doctorPortrait: '/assets/aistudio/_HorizonSmile__centredentaire__marrakech__1__a3f849b3_a3f849b3.jpg',
-    surgeryAction: '/assets/aistudio/5_ab0769aa_ab0769aa.jpg',
-    clinicVideo: '/assets/aistudio/WhatsApp_Video_2026-12-06_at_15.47.39_d19db0e0_d19db0e0.mp4',
+    logo: 'assets/aistudio/2bd1f0a9-d215-4e76-a832-612380381029_removalai_preview_024ab1eb_024ab1eb.png',
+    doctorPortrait: 'assets/aistudio/_HorizonSmile__centredentaire__marrakech__1__a3f849b3_a3f849b3.jpg',
+    surgeryAction: 'assets/aistudio/5_ab0769aa_ab0769aa.jpg',
+    clinicVideo: 'assets/aistudio/WhatsApp_Video_2026-12-06_at_15.47.39_d19db0e0_d19db0e0.mp4',
   },
 };
 
@@ -129,7 +129,7 @@ export const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
   {
     id: 'case-hollywood-smile',
     treatmentType: 'veneers',
-    imageSrc: '/assets/aistudio/Un_sourire_qui_change_tout___Horizonsmile__centredentaire__Marrakech_bb7a90f6_bb7a90f6.jpg',
+    imageSrc: 'assets/aistudio/Un_sourire_qui_change_tout___Horizonsmile__centredentaire__Marrakech_bb7a90f6_bb7a90f6.jpg',
     titleAr: 'تحول كامل للابتسامة — تجميل الأسنان الأمامية',
     titleFr: 'Transformation Complète du Sourire',
     titleEn: 'Complete Aesthetic Smile Makeover',
@@ -147,7 +147,7 @@ export const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
     id: 'case-whitening-medical',
     treatmentType: 'whitening',
     imageSrc:
-      '/assets/aistudio/______________Blanchiment_dentaire_Horizonsmile__centredentaire__marrakech__Blanchiment__whiteni_77c41182_77c41182.jpg',
+      'assets/aistudio/______________Blanchiment_dentaire_Horizonsmile__centredentaire__marrakech__Blanchiment__whiteni_77c41182_77c41182.jpg',
     titleAr: 'تبييض طبي احترافي للأسنان',
     titleFr: 'Blanchiment Dentaire Professionnel',
     titleEn: 'Clinical Teeth Whitening Result',
@@ -165,7 +165,7 @@ export const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
     id: 'case-cleaning-whitening',
     treatmentType: 'cleaning',
     imageSrc:
-      '/assets/aistudio/_____________________horizonsmile__centredentaire__marrakech__blanchiment__whitening_f12fb0f4_f12fb0f4.jpg',
+      'assets/aistudio/_____________________horizonsmile__centredentaire__marrakech__blanchiment__whitening_f12fb0f4_f12fb0f4.jpg',
     titleAr: 'علاج اللثة وإزالة التصبغات وتفتيح الأسنان',
     titleFr: 'Détartrage, Soin Gingival & Éclaircissement',
     titleEn: 'Deep Cleaning, Stain Removal & Brightening',
@@ -182,7 +182,7 @@ export const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
   {
     id: 'case-prosthetic-rehab',
     treatmentType: 'prothesis',
-    imageSrc: '/assets/aistudio/_Horizonsmile__centredentaire__marrakech_165829f6_165829f6.jpg',
+    imageSrc: 'assets/aistudio/_Horizonsmile__centredentaire__marrakech_165829f6_165829f6.jpg',
     titleAr: 'إعادة تأهيل الفك بالتركيبات الثابتة',
     titleFr: 'Réhabilitation Prothétique Fixe',
     titleEn: 'Fixed Prosthetic Smile Rehabilitation',
